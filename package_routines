@@ -134,7 +134,7 @@
 CONF=/etc/config/qpkg.conf
 QPKG_NAME="qbt"
 
-Ver=5.3.0
+Ver=5.3.1
 
 pkg_pre_install() {
   QPKG_ROOT=$(/sbin/getcfg $QPKG_NAME Install_Path -f ${CONF})
