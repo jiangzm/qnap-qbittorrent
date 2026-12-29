@@ -231,7 +231,7 @@ jobs:
 
           if ! git diff --staged --quiet; then
             git commit -m "chore: bump qBittorrent version to v${VERSION}"
-            git push origin HEAD:main
+            git push origin HEAD:master
           fi
 
       - name: Create Git Tag
